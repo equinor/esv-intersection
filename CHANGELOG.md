@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.10](https://github.com/equinor/esv-intersection/compare/v5.0.9...v5.0.10) (2026-12-04)
+
+
+### Bug Fixes
+
+* **taskless:** vulnerablilties 04-12-26 ([#1116](https://github.com/equinor/esv-intersection/issues/1116)) ([d2f98fa](https://github.com/equinor/esv-intersection/commit/d2f98fa8275f45d348833a5fe967dd4f9f7db27a))
+
 ## [5.0.9](https://github.com/equinor/esv-intersection/compare/v5.0.8...v5.0.9) (2026-10-26)
 
 
