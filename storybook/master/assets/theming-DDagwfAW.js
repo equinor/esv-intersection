@@ -1,0 +1,1 @@
+import{Dt as e,Lt as t}from"./DocsRenderer-JROSPFPF-oXRCOKmQ.js";e();export{t as color};
