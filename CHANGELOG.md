@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.11](https://github.com/equinor/esv-intersection/compare/v5.0.10...v5.0.11) (2026-12-17)
+
+
+### Bug Fixes
+
+* **npm:** bump vite from 8.3.5 to 8.4.4 ([#1121](https://github.com/equinor/esv-intersection/issues/1121)) ([7934ae2](https://github.com/equinor/esv-intersection/commit/7934ae2e88560f955433425ac6c384704b3e115b))
+
 ## [5.0.10](https://github.com/equinor/esv-intersection/compare/v5.0.9...v5.0.10) (2026-12-04)
 
 
