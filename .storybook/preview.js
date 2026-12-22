@@ -1,7 +1,6 @@
 const preview = {
   parameters: {
     docs: {
-      codePanel: true,
       source: {
         transform: async (source) => {
           const prettier = await import('prettier/standalone');
