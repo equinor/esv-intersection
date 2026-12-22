@@ -61,7 +61,7 @@
     "eslint-plugin-storybook": "^10.4.6",
     "husky": "^9.1.7",
     "jsdom": "^29.1.1",
-    "lint-staged": "^17.0.7",
+    "lint-staged": "^17.7.0",
     "mock-raf": "^1.0.1",
     "oxlint": "^1.82.0",
     "pixi.js": "^8.16.0",
@@ -71,7 +71,7 @@
     "typescript": "^5.9.3",
     "unplugin-dts": "^1.0.2",
     "vite": "^8.0.16",
-    "vitest": "^5.0.5",
+    "vitest": "^5.1.2",
     "vitest-canvas-mock": "^1.2.0"
   },
   "peerDependencies": {
@@ -79,15 +79,15 @@
   },
   "dependencies": {
     "@equinor/videx-math": "^1.1.8",
-    "@equinor/videx-vector2": "^1.0.53",
+    "@equinor/videx-vector2": "1.0.53",
     "curve-interpolator": "3.3.1",
-    "d3-array": "^3.2.4",
-    "d3-axis": "^3.0.0",
-    "d3-color": "^3.1.0",
-    "d3-interpolate": "^3.0.1",
-    "d3-scale": "^4.0.2",
-    "d3-selection": "^3.0.0",
-    "d3-shape": "^3.2.0",
-    "d3-zoom": "^3.0.0"
+    "d3-array": "^3.2.5",
+    "d3-axis": "^3.0.1",
+    "d3-color": "^3.1.1",
+    "d3-interpolate": "^3.0.2",
+    "d3-scale": "^4.0.3",
+    "d3-selection": "^3.0.1",
+    "d3-shape": "^3.2.1",
+    "d3-zoom": "^3.0.1"
   }
 }
